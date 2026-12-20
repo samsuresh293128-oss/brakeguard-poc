@@ -1,0 +1,32 @@
+{
+  "dt_s": 0.1,
+  "duration_s": 60,
+  "truck_speed_kmph": 80,
+  "rider_speed_kmph": 40,
+  "initial_gap_m": 420,
+  "normal": {
+    "pressure_bar": 8.0,
+    "temperature_c": 120,
+    "vibration_mm_s": 2
+  },
+  "fault_start_s": 10,
+  "pressure_drop_bar_per_s": 0.15,
+  "temperature_rise_c_per_s": 10,
+  "vibration_rise_mm_s_per_s": 0.2,
+  "warning": {
+    "pressure_bar": 6.5,
+    "temperature_c": 250
+  },
+  "danger": {
+    "pressure_bar": 5.0,
+    "temperature_c": 350
+  },
+  "brakeguard": {
+    "system_delay_s": 0.5,
+    "decel_m_s2": 3.5
+  },
+  "no_brakeguard": {
+    "driver_reaction_s": 1.5,
+    "decel_m_s2": 0.6
+  }
+}
