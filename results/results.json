@@ -1,0 +1,23 @@
+{
+  "with_brakeguard": {
+    "run": "with_brakeguard",
+    "warning_s": 20.0,
+    "danger_s": 30.0,
+    "warning_lead_time_s": 10.0,
+    "gap_at_danger_m": 86.7,
+    "collision_at_s": null,
+    "stop_time_s": 36.9,
+    "stopping_distance_m": 82.8,
+    "min_gap_m": 62.9,
+    "outcome": "Accident prevented, rider saved"
+  },
+  "without_brakeguard": {
+    "run": "without_brakeguard",
+    "warning_s": 20.0,
+    "danger_s": 30.0,
+    "warning_lead_time_s": 10.0,
+    "gap_at_danger_m": 86.7,
+    "collision_at_s": 39.6,
+    "outcome": "Collision at T = 39.6 s"
+  }
+}
